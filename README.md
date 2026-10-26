@@ -63,9 +63,9 @@
 ### :blue_book: Recent Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Prompt caching: what the model keeps between your requests](https://gsavitha.in/blog/prompt-caching/)
+- [Making Coding Agents Trustworthy: Ideas You Can Actually Use](https://gsavitha.in/blog/making-coding-agents-trustworthy/)
 
-- [Making Coding Agents Trustworthy: Notes from Lauren Tan&#39;s Talk](https://gsavitha.in/blog/making-coding-agents-trustworthy/)
+- [Prompt caching: what the model keeps between your requests](https://gsavitha.in/blog/prompt-caching/)
 
 - [The Two Sides of Building an AI Application](https://gsavitha.in/blog/two-sides-of-ai-engineering/)
 
